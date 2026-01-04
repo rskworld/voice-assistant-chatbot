@@ -1,0 +1,37 @@
+# Voice Assistant Chatbot - Git Ignore
+# Developed by: RSK World
+# Website: https://rskworld.in
+# Email: help@rskworld.in
+# Phone: +91 93305 39277
+# Year: 2026
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build files (if any)
+dist/
+build/
+
+# Node modules (if added later)
+node_modules/
+
+# Environment files
+.env
+.env.local
